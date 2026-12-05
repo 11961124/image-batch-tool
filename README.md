@@ -5,6 +5,8 @@
 支持从 Windows 资源管理器将一张或多张 PNG、JPG、JPEG 图片，或一个文件夹，直接拖到“输入”栏。
 
 Windows用户可在本页下载 图片批量修改工具v10.3.exe，双击运行。
+<img width="760" height="702" alt="image" src="https://github.com/user-attachments/assets/34cc8b29-20ce-4d30-8e16-2b5fb80151fe" />
+
 
 # 图片批量压缩（Windows）
 
